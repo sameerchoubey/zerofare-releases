@@ -2,21 +2,23 @@
 
 ZeroFare finds Air India award seats day by day and lays out every Maharaja Club award seat by date. This repository only holds the app's downloads; buy it and get help at **[zerofare.app](https://zerofare.app)**.
 
-## Beta
+**[Download ZeroFare.dmg](https://github.com/sameerchoubey/zerofare-releases/releases/latest/download/ZeroFare.dmg)** (always the newest version) · [all versions](https://github.com/sameerchoubey/zerofare-releases/releases)
 
-**[Download the beta](https://github.com/sameerchoubey/zerofare-releases/releases/download/beta/ZeroFare.dmg)**. The link always gives the newest beta. It works for testers we've added; sign in with the email you gave us.
+Needs macOS 14 Sonoma or later, on an Apple silicon or Intel Mac.
 
-The beta isn't signed by Apple yet, so macOS stops it the first time:
+## Install
 
 1. Open ZeroFare.dmg and drag ZeroFare into Applications.
-2. Open ZeroFare. When macOS says "Apple could not verify ZeroFare…", press **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down to "ZeroFare was blocked…" and press **Open Anyway**, then **Open Anyway** again and your Mac's password. On macOS 14 Sonoma you can instead Control-click ZeroFare in Applications and choose **Open**.
-4. Sign in with your email (we send a 6-digit code), then sign in to Air India inside ZeroFare once.
+2. Open ZeroFare and sign in with the email you bought it with (we email you a 6-digit code). Then sign in to Air India inside ZeroFare once.
 
-Each new beta: download it from the same link, replace the app in Applications, and repeat step 3.
+## The first time you open it
 
-## Needs
+ZeroFare isn't registered with Apple yet, so your Mac asks before opening it:
 
-macOS 14 Sonoma or later, on an Apple silicon or Intel Mac.
+1. When your Mac says it can't verify ZeroFare, press **Done** (or **OK**).
+2. Open **System Settings → Privacy & Security**, scroll down to "ZeroFare was blocked" and press **Open Anyway**.
+3. Press **Open Anyway** again and type your Mac's password. From then on it opens like any app.
 
-Support: support@zerofare.app. ZeroFare isn't affiliated with Air India.
+You do this once, and again after an update.
+
+Help: support@zerofare.app. ZeroFare isn't affiliated with Air India.
